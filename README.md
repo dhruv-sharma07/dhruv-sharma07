@@ -129,6 +129,7 @@ quote: "The best systems are engineered with curiosity, precision, and purpose."
 
 | Project | Live | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
+| 👗 **[Vestiar](https://github.com/dhruv-sharma07/vestiar)** | [App ↗](https://vestiar.vercel.app/) | Smart digital wardrobe that organizes your clothes and pairs outfits using AI. | `Next.js` `TypeScript` `Tailwind` `Prisma` |
 | ⚖️ **[NyayaBot](https://github.com/dhruv-sharma07/NyayaBot)** | [Demo ↗](https://dhruv-sharma07.github.io/NyayaBot/) | India's AI Legal Advisor covering IPC, CrPC, BNS 2024 & 200+ Indian Acts. | `Python` `AI/NLP` `HTML5` |
 | 🌐 **[Portfolio](https://github.com/dhruv-sharma07/portfolio)** | [Site ↗](https://dhruv-sharma07.github.io/portfolio/) | Personal developer portfolio and resume site. | `HTML/CSS/JS` `GitHub Pages` |
 | 📱 **[EduPlay](https://github.com/dhruv-sharma07/EduPlay)** | Repo | Educational Android app for rural schools (Class 1–5) with games and attendance tracking. | `Android` `SQLite` |
