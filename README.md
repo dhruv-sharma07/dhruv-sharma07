@@ -29,6 +29,9 @@
     <a href="https://www.linkedin.com/in/dhruv-sharma-52b2532bb/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
+    <a href="https://dhruv-sharma07.github.io/portfolio/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
     <a href="https://github.com/dhruv-sharma07">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
@@ -122,13 +125,18 @@ quote: "The best systems are engineered with curiosity, precision, and purpose."
 
 ---
 
-### 🔥 Featured Projects
+### 🔥 Featured Projects & Live Demos
 
-| Project | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :---: |
-| ⚖️ **[NyayaBot](https://github.com/dhruv-sharma07/NyayaBot)** | India's AI Legal Advisor — Zero-config advisor covering IPC, CrPC, BNS 2024 & 200+ Indian Acts. | `Python` `AI/NLP` `HTML5` `Legal-Tech` | 🟢 Active |
-| 👗 **[Wardrobe AI](https://github.com/dhruv-sharma07)** | Intelligent personal styling & smart digital wardrobe organizer. | `Next.js` `TypeScript` `Tailwind` `Prisma` | 🟢 In Dev |
-| ⚡ **[Harbor Click Pipeline](https://github.com/dhruv-sharma07)** | High-throughput data extraction & evaluation pipeline for task benchmarks. | `Python` `Automation` `Docker` `PyProject` | 🟢 Active |
+| Project | Live URL | Description | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **[PulseDesk](https://github.com/dhruv-sharma07/pulsedesk-agentic-web)** | [Live Demo ↗](https://dhruv-sharma07.github.io/pulsedesk-agentic-web/) | Two-agent Open Agentic Web civic relief bulletin & shelter directory (Cognizant Challenge). | `HTML/CSS/JS` `MCP` `Agentic Web` |
+| **[PatchPilot](https://github.com/dhruv-sharma07/patchpilot-nebius)** | [Live Replay ↗](https://dhruv-sharma07.github.io/patchpilot-nebius/) | Autonomous sandbox bug hunter & verified PR engineer powered by Nebius Token Factory & Nemotron. | `Python` `Nemotron` `Docker` |
+| **[SwarmLint](https://github.com/dhruv-sharma07/swarmlint)** | [Live Demo ↗](https://dhruv-sharma07.github.io/swarmlint/) | Deterministic verification, entity drift auditing & `bb_write` patch generation for IRYS Stateful Swarms. | `TypeScript` `React` `MCP` |
+| **[MossRelay](https://github.com/dhruv-sharma07/mossrelay)** | [Live Demo ↗](https://dhruv-sharma07.github.io/mossrelay/) | Sub-10ms retrieval, durable checkpoints & selective interruption recovery for Long-Horizon AI Agents. | `TypeScript` `React` `DAG` |
+| **[Vestiar](https://github.com/dhruv-sharma07/vestiar)** | [Live App ↗](https://vestiar.vercel.app/) | Smart digital wardrobe organizer and AI outfit pairing platform. | `Next.js` `TypeScript` `Tailwind` `Prisma` |
+| **[NyayaBot](https://github.com/dhruv-sharma07/NyayaBot)** | [Live Demo ↗](https://dhruv-sharma07.github.io/NyayaBot/) | India's AI Legal Advisor covering IPC, CrPC, BNS 2024 & 200+ Indian Acts. | `Python` `AI/NLP` `HTML5` |
+| **[Portfolio](https://github.com/dhruv-sharma07/portfolio)** | [Live Site ↗](https://dhruv-sharma07.github.io/portfolio/) | Personal developer portfolio & resume site. | `HTML/CSS/JS` `GitHub Pages` |
+| **[Harbor Click Pipeline](https://github.com/dhruv-sharma07/harbor-click-pipeline)** | Repo only | High-throughput evaluation pipeline for task benchmarks. | `Python` `Docker` |
 
 ---
 
